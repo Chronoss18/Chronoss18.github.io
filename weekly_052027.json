@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "weekly-2027-W05",
+  "revision": 1,
+  "type": "weekly",
+  "startsAtUtc": "2027-02-01T00:00:00Z",
+  "endsAtUtc": "2027-02-08T00:00:00Z",
+  "ruleset": "challenge-v1",
+  "mode": "arkanRun",
+  "map": { "id": "crossroads", "contentVersion": 1, "variant": "default" },
+  "difficulty": "hard",
+  "seed": 52027,
+  "startingGold": 150,
+  "startingCrystals": 4,
+  "minimumSavedCrystals": 2,
+  "waveCount": 4,
+  "waves": [
+    { "groups": [{ "enemy": "normal", "tier": 1, "count": 12, "entry": "west", "startTick": 0, "spacingTicks": 24 }] },
+    { "groups": [{ "enemy": "runner", "tier": 1, "count": 12, "entry": "east", "startTick": 0, "spacingTicks": 18 }] },
+    { "groups": [{ "enemy": "guardian", "tier": 1, "count": 12, "entry": "west", "startTick": 0, "spacingTicks": 18 }] },
+    { "groups": [
+      { "enemy": "normal", "tier": 2, "count": 8, "entry": "west", "startTick": 0, "spacingTicks": 20 },
+      { "enemy": "normal", "tier": 2, "count": 8, "entry": "east", "startTick": 0, "spacingTicks": 20 }
+    ] }
+  ],
+  "enemyFusion": { "policy": "fixed", "fromTier1Percent": 60, "fromTier2Percent": 75 },
+  "towers": { "maxLiveByFamily": { "basic": 4, "frost": 3, "fire": 3 }, "maxTier": 2, "fusionResultTiers": [2], "synergy": true },
+  "arkanArsenal": {
+    "deck": [
+      { "cardId": 1, "copies": 1 }, { "cardId": 2, "copies": 2 }, { "cardId": 5, "copies": 1 },
+      { "cardId": 6, "copies": 1 }, { "cardId": 8, "copies": 1 },
+      { "cardId": 9, "copies": 1 }, { "cardId": 17, "copies": 1 }
+    ],
+    "allowWaveOverlap": false
+  },
+  "talents": { "policy": "disabled" },
+  "commander": true,
+  "attempts": { "policy": "limited", "limit": 3 },
+  "rewardId": "major-foundry-writ"
+}
