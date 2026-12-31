@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2027-01-03",
+  "revision": 1,
+  "type": "daily",
+  "startsAtUtc": "2027-01-03T00:00:00Z",
+  "endsAtUtc": "2027-01-04T00:00:00Z",
+  "ruleset": "challenge-v1",
+  "mode": "classic",
+  "map": { "id": "fork-adaptive", "contentVersion": 1, "variant": "default" },
+  "difficulty": "normal",
+  "seed": 30127,
+  "startingGold": 190,
+  "startingCrystals": 3,
+  "minimumSavedCrystals": 1,
+  "waveCount": 3,
+  "waves": [
+    { "groups": [{ "enemy": "normal", "tier": 1, "count": 8, "entry": "west", "startTick": 0, "spacingTicks": 24 }] },
+    { "groups": [{ "enemy": "runner", "tier": 1, "count": 9, "entry": "west", "startTick": 0, "spacingTicks": 18 }] },
+    { "groups": [{ "enemy": "guardian", "tier": 1, "count": 8, "entry": "west", "startTick": 0, "spacingTicks": 20 }] }
+  ],
+  "enemyFusion": { "policy": "customBase", "fromTier1Percent": 40, "fromTier2Percent": 55 },
+  "towers": { "maxLiveByFamily": { "frost": 2, "fire": 1 }, "maxTier": 2, "fusionResultTiers": [2], "synergy": false },
+  "classicCards": { "allowedIds": ["arcane-fury", "salvage-pact", "frugal-foundations", "far-reach", "measured-investment", "reckless-expansion", "dark-investment"] },
+  "talents": { "policy": "disabled" },
+  "commander": true,
+  "attempts": { "policy": "unlimited" },
+  "rewardId": "minor-supply-cache"
+}
